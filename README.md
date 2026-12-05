@@ -6,13 +6,12 @@ I am an aspiring programmer with a love for music and writing. My journey involv
 
 ## 🚀 About Me
 
+- I have a fascination with learning more about C, Assembly, and other lower languages, but I'm relegated to more Sysadmin work and Internet Security type stuff
+- 
 
 ## 🌱 Currently Exploring
 
-- 🚀 Learning Full Stack Web Development
-  - Exploring the ins and outs of React and Redux for dynamic front-end experiences.
-  - Navigating through the world of React Router for seamless page transitions.
-  - Styling with Tailwind CSS to create modern and responsive user interfaces.
+- 🚀 Learning about Networking and Linux Administration
   
 
  ## 🏆 Achievements
