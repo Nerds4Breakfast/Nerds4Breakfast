@@ -6,7 +6,7 @@ I am an aspiring programmer with a love for music and writing. My journey involv
 
 ## 🚀 About Me
 
-- I have a fascination with learning more about C, Assembly, and other lower languages, but I'm relegated to more Sysadmin work and Internet Security type stuff
+- I have a fascination with learning more about C, Assembly, and other lower languages, I'm currently studying Linux technologies and general Networking concepts
 - 
 
 ## 🌱 Currently Exploring
